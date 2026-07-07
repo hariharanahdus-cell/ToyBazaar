@@ -1,0 +1,42 @@
+body{
+    text-align: center;
+}
+.heading{
+    font-family: cursive;
+    color: rgb(46, 76, 131);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 120px;
+    margin-bottom: 30px;
+}
+.thanks{
+    font-family: cursive;
+    font-size: large;
+    background-color: rgb(46, 76, 131);
+    color: white;
+    width: 500px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgb(90, 88, 88);
+    transition: .4s;
+    margin: auto;
+}
+.thanks:hover{
+    transform: translateY(10px);
+    box-shadow: 0 5px 10px black;
+}
+.btn{
+    font-family: cursive;
+    background:white;
+    color:black;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+    border-radius:5px;
+    transition: .3s;
+}
+.btn:hover{
+    background-color: rgb(24, 47, 88);
+    transform: translateY(-8px);
+    box-shadow: 0 4px 10px rgb(48, 46, 46);
+}

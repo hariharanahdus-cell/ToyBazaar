@@ -1,0 +1,48 @@
+h2{
+  text-align: center;
+  color: rgb(46, 76, 131);
+  font-family: cursive;
+  font-size: xx-large;
+  margin-bottom: 60px;
+}
+.form{
+  text-align: center;
+  margin: auto;
+  color: white;
+  font-family: cursive;
+  background-color: rgb(46, 76, 131);
+  padding: 20px;
+  width: 400px;
+  border: 1px solid black;
+  border-radius: 20px;
+  box-shadow: 0 5px 10px rgb(83, 83, 80);
+}
+.form:hover{
+  transform: translateY(10px);
+  box-shadow: 0 5px 10px black;
+}
+.form a{
+  color: white;
+}
+.form a:hover{
+  color: darkred;
+}
+.input-container{
+  padding: 10px;
+  border-radius: 30px;
+  border: none;
+}
+.submit{
+  padding: 10px;
+  font-family: cursive;
+  border-radius: 20px;
+  border: 1px solid white;
+  color: white;
+  background-color: rgb(46, 76, 131);
+  box-shadow: 0 5px 10px rgb(61, 63, 66);
+  transition: .3s;
+}
+.submit:hover{
+  box-shadow: 0 5px 10px black;
+  transform: translateY(10px);
+}

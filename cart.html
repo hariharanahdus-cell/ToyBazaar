@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="icon" type="png" href="images/logo.png">
+    <link rel="stylesheet" href="assets/CSS/cart.css">
+</head>
+<body>
+    <h1 >🛒 Shopping Cart</h1>
+    <table border="1" width="80%" align="center">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Remove</th>
+            </tr>
+        </thead>
+        <tbody id="cartItems"></tbody>
+    </table>
+    <h2 id="grandTotal"></h2>
+    <button id="pay-btn">💸Pay</button>
+    <script src="assets/JS/displayCart.js"></script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="assets/JS/payment.js"></script>
+</body>
+</html>
